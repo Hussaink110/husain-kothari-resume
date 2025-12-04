@@ -1,0 +1,74 @@
+{
+  "name": "resume-web-template",
+  "version": "1.0.0",
+  "description": "A modern, responsive résumé website template built with HTML, CSS, and JavaScript",
+  "main": "index.html",
+  "scripts": {
+    "start": "http-server -p 8080 -c-1",
+    "dev": "http-server -p 8080 -c-1 -o",
+    "build": "npm run minify-css && npm run minify-js",
+    "minify-css": "cleancss -o dist/styles.min.css styles.css",
+    "minify-js": "uglifyjs script.js -o dist/script.min.js -c -m",
+    "serve": "python -m http.server 8000",
+    "deploy": "npm run build && gh-pages -d .",
+    "lint-css": "stylelint styles.css",
+    "lint-js": "eslint script.js",
+    "format": "prettier --write \"*.{html,css,js,md}\"",
+    "validate-html": "html-validate index.html",
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "keywords": [
+    "resume",
+    "template",
+    "portfolio",
+    "website",
+    "responsive",
+    "html",
+    "css",
+    "javascript",
+    "cv",
+    "personal-website"
+  ],
+  "author": {
+    "name": "Your Name",
+    "email": "your.email@example.com",
+    "url": "https://yourwebsite.com"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/resume-web-template.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/resume-web-template/issues"
+  },
+  "homepage": "https://yourusername.github.io/resume-web-template",
+  "devDependencies": {
+    "clean-css-cli": "^5.6.2",
+    "eslint": "^8.57.0",
+    "gh-pages": "^6.1.1",
+    "html-validate": "^8.7.4",
+    "http-server": "^14.1.1",
+    "prettier": "^3.2.4",
+    "stylelint": "^16.2.1",
+    "stylelint-config-standard": "^36.0.0",
+    "uglify-js": "^3.17.4"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead",
+    "not ie 11"
+  ],
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  },
+  "files": [
+    "index.html",
+    "styles.css",
+    "script.js",
+    "README.md",
+    "dist/"
+  ]
+}
